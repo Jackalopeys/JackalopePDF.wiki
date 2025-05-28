@@ -23,23 +23,23 @@
 
 * .NET 6 and above
 * Windows Console Applications and other .NET runtimes
-* Requires [[PDFsharp](https://github.com/empira/PDFsharp)](https://github.com/empira/PDFsharp)
+* Requires [[PDFsharp](https://github.com/empira/PDFsharp)]
 
 ---
 
 ## 📘 Documentation
 
-👉 [[How to Use JackalopePDF](https://github.com/Jackalopeys/JackalopePDF/wiki/How-to-Use-JackalopePDF)](https://github.com/Jackalopeys/JackalopePDF/wiki/How-to-Use-JackalopePDF)
+👉 [[How to Use JackalopePDF](https://github.com/Jackalopeys/JackalopePDF/wiki/How-to-Use-JackalopePDF)]
 Start here for examples, setup guide, and sample code.
 
 ---
 
 ## 💬 Community & Support
 
-Found a bug? Have a suggestion? [[Open an issue](https://github.com/Jackalopeys/JackalopePDF/issues)](https://github.com/Jackalopeys/JackalopePDF/issues) or email me directly.
+Found a bug? Have a suggestion? [[Open an issue](https://github.com/Jackalopeys/JackalopePDF/issues)] or email me directly.
 Want to support or license JackalopePDF commercially? Visit the Gumroad page below:
 
-🔗 **[[Buy Commercial License on Gumroad](https://your-gumroad-link.com/)](https://your-gumroad-link.com)**
+🔗 **[[Buy Commercial License on Gumroad](jackalopeys.gumroad.com/l/jackalopePDF)]**
 
 ---
 
