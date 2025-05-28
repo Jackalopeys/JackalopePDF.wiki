@@ -26,7 +26,7 @@ No UI. No RDLC. No BS. Just clean reports.
 
 ---
 
-### 😎 What You Get (เวอร์ชันขำ ๆ แบบ indie dev)
+### 😎 What You Get
 * ✅ .dll that does the job
 * ✅ Full docs in GitHub Wiki (not 200 pages, don’t worry)
 * ✅ PDF sample to preview output
