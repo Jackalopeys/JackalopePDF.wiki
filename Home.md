@@ -1,6 +1,5 @@
-# 🐇 JackalopePDF.dll — Lightweight .NET PDF Generator for Custom Reports
-
-🔗 GitHub: [[github.com/Jackalopeys/JackalopePDF](https://github.com/Jackalopeys/JackalopePDF)](https://github.com/Jackalopeys/JackalopePDF)
+# 🐇 JackalopePDF.dll
+— Lightweight .NET PDF Generator for Custom Reports
 
 **Tired of templates? Sick of XML layouts?**
 **JackalopePDF** lets you generate beautiful, structured, multi-page PDFs in plain C#.
@@ -56,5 +55,7 @@ Free version includes watermark protection.
 
 ### ❤️ Questions?
 
-Email: **[[jackalope.ys@gmail.com](mailto:jackalope.ys@gmail.com)]**
-Docs: [[GitHub Wiki](https://github.com/Jackalopeys/JackalopePDF/wiki)]
+* Email: **[[jackalope.ys@gmail.com](mailto:jackalope.ys@gmail.com)]**
+* Docs: [[GitHub Wiki](https://github.com/Jackalopeys/JackalopePDF/wiki)]
+* GitHub: [[github.com/Jackalopeys/JackalopePDF](https://github.com/Jackalopeys/JackalopePDF)]
+* GumRoad : [[JackalopePDF](https://jackalopeys.gumroad.com/l/jackalopePDF)]
