@@ -1,5 +1,3 @@
-# 🐇 Welcome to JackalopePDF
-
 **JackalopePDF** is a lightweight, developer-friendly .NET library for generating PDF reports with precise layout control, dynamic content rendering, and customizable typography. Whether you're building invoices, summaries, or internal documents, JackalopePDF helps you craft them with style and structure.
 
 > 💡 Built on top of PDFsharp, but with smarter rendering, better table logic, and built-in helper functions.
