@@ -1,5 +1,4 @@
-
-🦊 JackalopePDF.dll — Lightweight .NET PDF Generator for Custom Reports
+# 🐇 JackalopePDF.dll — Lightweight .NET PDF Generator for Custom Reports
 
 🔗 GitHub: [[github.com/Jackalopeys/JackalopePDF](https://github.com/Jackalopeys/JackalopePDF)](https://github.com/Jackalopeys/JackalopePDF)
 
