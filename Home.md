@@ -1,42 +1,61 @@
-# 🐇 Welcome to JackalopePDF
 
-Welcome to **JackalopePDF**, a minimalist PDF & Excel generation library for .NET 🦊
+🦊 JackalopePDF.dll — Lightweight .NET PDF Generator for Custom Reports
 
-With just a few lines of code, you can render reports, tables, and custom layouts — using pure C# objects — no extra markup needed.
+🔗 GitHub: [[github.com/Jackalopeys/JackalopePDF](https://github.com/Jackalopeys/JackalopePDF)](https://github.com/Jackalopeys/JackalopePDF)
 
-Perfect for internal tools, financial statements, invoices, and more.
-
----
-
-
-### ✨ Why JackalopePDF?
-
-- 🖨️ Generate PDFs from DataTable with one-line commands
-- 🧩 Zero-dependency — pure .NET, works out of the box
-- 🪶 Lightweight, no extra files, no markup needed
-- 📊 Full control over layout, font, styling
-- 🤖 Built-in helpers for currency, column formatting, table styling
-- 🔐 Commercial-license ready (royalty-free)
-
+**Tired of templates? Sick of XML layouts?**
+**JackalopePDF** lets you generate beautiful, structured, multi-page PDFs in plain C#.
+No UI. No RDLC. No BS. Just clean reports.
 
 ---
 
-## Compatibility
+### 🎯 Perfect for:
 
-* .NET 6 and above
-* Windows Console Applications and other .NET runtimes
-* Requires [[PDFsharp](https://github.com/empira/PDFsharp)]
-
----
-
-## Community & Support
-
-Found a bug? Have a suggestion? [[Open an issue](https://github.com/Jackalopeys/JackalopePDF/issues)] or email me directly.
-Want to support or license JackalopePDF commercially? Visit the Gumroad page below:
-
-🔗 **[[Buy Commercial License on Gumroad](jackalopeys.gumroad.com/l/jackalopePDF)]**
+* .NET devs building internal tools
+* Teams needing dynamic PDF reports
+* Anyone tired of bloated libraries like iText or RDLC
 
 ---
 
-👉 [Quick Start](https://github.com/Jackalopeys/JackalopePDF/wiki/2.-Quick-Start)  
-📚 [Full API Reference](https://github.com/Jackalopeys/JackalopePDF)
+### ✅ Features
+
+* 📄 Auto table rendering with pagination
+* 💰 Per-page subtotal + grand total
+* 🎨 Font control, zebra striping, column alignments
+* 🖋 Full Unicode support — ไทย, 日本語, عربى
+* 🖼 Embed or load images directly
+* 🧱 Lightweight .dll (netstandard2.0)
+
+---
+
+### 😎 What You Get (เวอร์ชันขำ ๆ แบบ indie dev)
+* ✅ .dll that does the job
+* ✅ Full docs in GitHub Wiki (not 200 pages, don’t worry)
+* ✅ PDF sample to preview output
+* ✅ No login. No DRM. No limits.
+
+---
+
+### 🚫 Trial Notice
+
+Free version includes watermark protection.
+👉 Want a clean version with commercial rights?
+**Buy it for just \$29.**
+
+---
+
+### 🧠 Philosophy
+
+> "Your time is worth more than XML hell."
+> — Jackalope
+
+* ✅ Use it for anything (personal, commercial, weird stuff)
+* ❌ No promises. No support hotline. If I feel nice, I patch.
+* 🔥 \$29 is the price of peace of mind
+
+---
+
+### ❤️ Questions?
+
+Email: **[[jackalope.ys@gmail.com](mailto:jackalope.ys@gmail.com)]**
+Docs: [[GitHub Wiki](https://github.com/Jackalopeys/JackalopePDF/wiki)]
