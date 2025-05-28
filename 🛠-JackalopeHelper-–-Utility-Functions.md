@@ -1,5 +1,3 @@
-## 🛠 JackalopeHelper – Utility Functions
-
 ### 🔹 `GetReady()`
 
 **Type:** `void`
