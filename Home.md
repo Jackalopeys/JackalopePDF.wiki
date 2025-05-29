@@ -7,6 +7,19 @@ No UI. No RDLC. No BS. Just clean reports.
 
 ---
 
+### Works with
+
+* Console Apps (.NET 6+)
+* Web APIs (ASP.NET Core)
+* Background Services / Workers
+* Azure Functions & AWS Lambda
+* Linux / Windows / Docker Runtime
+* No UI, No Designer, No Browser required
+
+Built with pure .NET and PdfSharp, no external dependencies
+
+---
+
 ### 🎯 Perfect for:
 
 * .NET devs building internal tools
